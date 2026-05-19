@@ -8,7 +8,7 @@
 
 #     writer.writerow([1, "Jaswanth", 22])
 
-#     writer.writerow([2, "Ravi", 23])
+#     writer.writerow([2, "Ravi kumar", 23])
 
 # print("CSV file created successfully")
 
